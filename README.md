@@ -20,7 +20,7 @@ Progetto per il laboratorio di Tecnologie Web (A.A. 2026/2027), Università di B
 - **Tipografia e viewport**: dimensioni del testo in `rem`, con uso di `vh` e `vw` per altezze e spaziature fluide.
 - **Posizionamento**: barra di navigazione `sticky` in cima alla pagina e didascalie in `absolute` sopra le foto.
 - **Flexbox**: articoli disposti in righe con wrap automatico e galleria che passa a colonna singola su schermi stretti (sotto i 600px).
-- **Bootstrap 5**: utilizzato nella pagina contatti per la navbar con hamburger menu e la griglia responsive a colonne.
+- **Bootstrap 5**: utilizzato nella pagina contatti per la navbar e la griglia responsive a colonne.
 - **Animazioni**: effetti di hover con `transition` (immagini, bottoni, link) e animazione `fadeInUp` al caricamento dei blocchi.
 
 ## Autore

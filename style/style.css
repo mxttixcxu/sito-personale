@@ -5,7 +5,7 @@ html {
 }
 
 body {
-    min-height: 100vh;
+    height: 100vh;
     margin: 0;
     padding: 0;
     background-color: #f7f3fa;
@@ -70,7 +70,7 @@ header {
 }
 
 header h1 {
-    font-size: 2.2rem;
+    font-size: 2rem;
     font-weight: bold;
     color: #1a222c;
     letter-spacing: 1px;
@@ -104,11 +104,9 @@ input[type="submit"],
     background-color: #aff28b;
     color: #243b2b;
     font-size: 1rem;
-    font-weight: 500;
     padding: 10px 20px;
     border: none;
-    border-radius: 6px;
-    cursor: pointer;
+    border-radius: 5px;
     transition: background-color 0.2s ease-in-out, transform 0.2s ease;
 }
 
@@ -125,7 +123,7 @@ textarea {
     color: #30243a;
     border: 1px solid #5560f1;
     padding: 8px;
-    transition: box-shadow 0.3s ease;
+    transition: box-shadow 0.3s ease, border-color 0.5s ease-in-out;
     outline: none;
     border-radius: 5px;
 }
@@ -141,7 +139,7 @@ textarea:focus {
 nav {
     position: sticky;
     top: 0;
-    z-index: 100;
+    z-index: 100; /* mette la navbar più in alto rispetto agli altri elementi della pagina*/
     background-color: #a388d2;
     border-bottom: 1px solid #a568d3;
 }
@@ -150,7 +148,7 @@ nav a {
     display: inline-block;
     color: #30243a;
     text-decoration: none;
-    padding: 8px 16px;
+    padding: 10px 15px;
     border-radius: 20px;
     transition: background-color 0.3s ease-in, color 0.3s ease;
 }
@@ -159,7 +157,6 @@ nav a:hover,
 nav a.active {
     color: #30243a;
     background-color: #c4d7ff;
-    text-decoration: none;
 }
 
 nav ul {
@@ -197,7 +194,7 @@ article.full-width {
     flex: 1 1 100%;
 }
 
-/* indice */
+/* indice nella pagina about.html */
 #indice {
     background-color: #c4d7ff;
     border: 1px solid #f5b2ff;
@@ -206,7 +203,6 @@ article.full-width {
     margin: 20px auto;
     text-align: center;
     width: 60vw;
-    max-width: 600px;
     animation: fadeInUp 0.4s ease-out;
 }
 
@@ -266,7 +262,7 @@ article.full-width {
     margin: 0;
     border-radius: 8px;
     overflow: hidden;
-    box-shadow: 0 4px 10px rgba(48, 36, 58, 0.12);
+    box-shadow: 0 5px 10px rgba(48, 36, 58, 0.12);
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
@@ -286,7 +282,7 @@ article.full-width {
     right: 0;
     background: rgba(48, 36, 58, 0.78);
     color: #ffffff;
-    font-size: 0.9rem;
+    font-size: 0.8rem;
     padding: 6px 8px;
     text-align: center;
     transition: background-color 0.25s ease;
@@ -294,7 +290,7 @@ article.full-width {
 
 .gallery-item:hover {
     transform: scale(1.05);
-    box-shadow: 0 8px 18px rgba(48, 36, 58, 0.25);
+    box-shadow: 0 10px 20px rgba(48, 36, 58, 0.25);
 }
 
 .gallery-item:hover figcaption {
@@ -317,15 +313,17 @@ article.full-width {
 .navbar-custom {
     background-color: #a388d2;
     border-bottom: 1px solid #a568d3;
-}
-
-.navbar-custom .navbar-brand {
-    color: #30243a;
-    font-weight: bold;
+    padding: 0;
 }
 
 .navbar-custom .navbar-nav {
-    gap: 20vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+    padding: 12px 0;
 }
 
 .navbar-custom .nav-link {
@@ -336,8 +334,7 @@ article.full-width {
     transition: background-color 0.3s ease-in, color 0.3s ease;
 }
 
-.navbar-custom .nav-link:hover,
-.navbar-custom .nav-link.active {
+.navbar-custom .nav-link:hover {
     background-color: #c4d7ff;
     color: #30243a;
 }
@@ -379,10 +376,6 @@ figure {
     margin: 10px 0;
 }
 
-img {
-    max-width: 100%;
-    height: auto;
-}
 
 /* footer */
 footer {
